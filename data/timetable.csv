@@ -1,0 +1,21 @@
+course_id,course_name,instructor,room,day,time,duration,enrolled_students,department
+CS101,Introduction to Programming,Dr. Smith,Room-101,Monday,09:00,90,25,Computer Science
+DS201,Data Structures,Dr. Johnson,Room-102,Monday,10:30,90,30,Computer Science
+AI301,Machine Learning,Dr. Williams,Room-103,Monday,14:00,120,20,AI Engineering
+CS102,Object Oriented Programming,Dr. Brown,Room-101,Monday,09:00,90,28,Computer Science
+DS202,Database Systems,Dr. Davis,Room-104,Tuesday,09:00,90,22,Data Science
+AI302,Deep Learning,Dr. Miller,Room-103,Tuesday,10:30,120,18,AI Engineering
+CS201,Computer Networks,Dr. Wilson,Room-105,Tuesday,14:00,90,26,Computer Science
+DS301,Big Data Analytics,Dr. Moore,Room-106,Wednesday,09:00,90,24,Data Science
+AI101,Artificial Intelligence Basics,Dr. Taylor,Room-107,Wednesday,10:30,90,32,AI Engineering
+CS301,Software Engineering,Dr. Anderson,Room-105,Wednesday,14:00,120,20,Computer Science
+DS101,Statistics for Data Science,Dr. Thomas,Room-108,Thursday,09:00,90,28,Data Science
+AI201,Computer Vision,Dr. Jackson,Room-107,Thursday,10:30,120,16,AI Engineering
+CS202,Web Development,Dr. White,Room-101,Thursday,14:00,90,30,Computer Science
+DS302,Machine Learning for Data Science,Dr. Harris,Room-102,Friday,09:00,120,22,Data Science
+AI302,Deep Learning,Dr. Miller,Room-103,Friday,09:00,120,18,AI Engineering
+CS102,Object Oriented Programming,Dr. Brown,Room-109,Friday,10:30,90,25,Computer Science
+DS203,Data Visualization,Dr. Martin,Room-110,Friday,14:00,90,20,Data Science
+AI303,Natural Language Processing,Dr. Thompson,Room-103,Monday,14:00,120,15,AI Engineering
+CS303,Cybersecurity,Dr. Garcia,Room-111,Tuesday,11:00,90,18,Computer Science
+DS304,Time Series Analysis,Dr. Martinez,Room-112,Wednesday,15:30,90,16,Data Science

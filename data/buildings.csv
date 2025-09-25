@@ -1,0 +1,26 @@
+building_id,building_name,building_type,floors,total_rooms,capacity,year_built,last_renovation,accessibility,energy_rating,coordinates_lat,coordinates_lng,facilities,departments,parking_spaces
+B001,Computer Science Building,Academic,5,50,2500,1995,2020,Yes,A,42.3601,-71.0942,"WiFi,Labs,Conference Rooms","Computer Science,AI Engineering",150
+B002,Data Science Center,Academic,4,40,2000,2010,2022,Yes,A+,42.3605,-71.0938,"WiFi,Research Labs,Visualization Studio","Data Science",120
+B003,Mathematics Hall,Academic,3,35,1750,1985,2018,Yes,B+,42.3598,-71.0945,"WiFi,Study Rooms,Tutorial Center",Mathematics,100
+B004,Physics Research Building,Academic,6,60,3000,2000,2021,Yes,A,42.3608,-71.0935,"WiFi,Research Labs,Clean Rooms",Physics,180
+B005,Engineering Complex,Academic,7,70,3500,2005,2023,Yes,A+,42.3612,-71.0930,"WiFi,Maker Space,Testing Labs","Engineering,Robotics",200
+B006,Library Central,Library,4,25,1500,1990,2019,Yes,A,42.3600,-71.0940,"WiFi,Study Spaces,Archives","Library Services",80
+B007,Student Union,Student Services,3,30,2000,1988,2020,Yes,B,42.3595,-71.0942,"WiFi,Food Court,Meeting Rooms","Student Affairs,Recreation",150
+B008,Administration Building,Administrative,2,20,800,1980,2017,Yes,B+,42.3593,-71.0948,"WiFi,Office Spaces","Administration,Finance",60
+B009,Residence Hall North,Residential,10,200,800,2015,2023,Yes,A,42.3615,-71.0925,"WiFi,Laundry,Common Areas","Housing Services",50
+B010,Residence Hall South,Residential,8,160,640,2012,2022,Yes,A,42.3585,-71.0955,"WiFi,Laundry,Study Lounges","Housing Services",40
+B011,Sports Complex,Recreation,2,15,5000,2008,2021,Yes,A,42.3590,-71.0950,"WiFi,Gym,Pool,Courts","Athletics,Recreation",300
+B012,Health Center,Health Services,2,12,300,1992,2020,Yes,A+,42.3597,-71.0943,"WiFi,Medical Equipment","Health Services,Counseling",30
+B013,Innovation Hub,Academic,3,25,1200,2018,2024,Yes,A+,42.3610,-71.0932,"WiFi,Startup Spaces,Fab Lab","Entrepreneurship,Innovation",75
+B014,Environmental Sciences,Academic,4,35,1750,1998,2021,Yes,A,42.3592,-71.0952,"WiFi,Research Labs,Green Roof","Environmental Sciences,Biology",90
+B015,Arts and Humanities,Academic,3,30,1500,1982,2019,Yes,B+,42.3588,-71.0958,"WiFi,Studios,Theater","Arts,Humanities,Languages",70
+B016,Dining Hall Main,Food Services,2,8,1200,1987,2022,Yes,A,42.3594,-71.0944,"WiFi,Kitchen,Seating Areas","Food Services",25
+B017,Conference Center,Events,2,10,800,2003,2023,Yes,A+,42.3606,-71.0936,"WiFi,AV Equipment,Catering","Events,Conferences",100
+B018,Security Office,Security,1,5,50,1995,2020,Yes,B,42.3596,-71.0946,"WiFi,Monitoring Systems","Campus Security",15
+B019,Maintenance Facility,Facilities,1,8,100,1990,2018,Yes,C,42.3580,-71.0960,"Workshop,Storage","Facilities Management",20
+B020,Parking Garage Central,Parking,5,0,0,2010,2022,Yes,B,42.3599,-71.0941,"Electric Charging,Security","Transportation Services",1200
+B021,Medical Research Lab,Research,3,20,600,2016,2024,Yes,A+,42.3614,-71.0928,"WiFi,BSL Labs,Equipment","Medical Research,Biology",50
+B022,AI Research Institute,Research,4,30,900,2020,2024,Yes,A+,42.3611,-71.0931,"WiFi,GPU Clusters,VR Lab","AI Research,Computer Science",80
+B023,Sustainability Center,Academic,2,15,500,2019,2024,Yes,A+,42.3587,-71.0957,"WiFi,Solar Panels,Weather Station","Environmental Studies",40
+B024,International House,Residential,6,100,400,2014,2023,Yes,A,42.3613,-71.0927,"WiFi,Cultural Center,Language Labs","International Students",30
+B025,Career Services,Student Services,2,10,200,1991,2021,Yes,A,42.3591,-71.0949,"WiFi,Interview Rooms,Resource Center","Career Development",25

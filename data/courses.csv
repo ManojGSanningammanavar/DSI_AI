@@ -1,0 +1,26 @@
+course_id,course_name,department,credits,instructor_id,semester,year,max_enrollment,current_enrollment,room,day,time,prerequisites,description,course_type
+CS101,Introduction to Programming,Computer Science,4,PROF001,Fall,2024,200,185,LH-101,Monday,09:00-10:30,"None","Fundamental programming concepts using Python",Lecture
+CS102,Data Structures,Computer Science,4,PROF002,Fall,2024,150,142,LH-102,Tuesday,10:45-12:15,CS101,"Advanced data structures and algorithms",Lecture
+CS201,Database Systems,Computer Science,3,PROF003,Fall,2024,120,108,LH-103,Wednesday,14:00-15:30,"CS101,CS102","Relational databases and SQL",Lecture
+CS301,Machine Learning,Computer Science,4,PROF004,Fall,2024,80,78,LH-104,Thursday,10:45-12:15,"CS101,CS102,MATH201","Introduction to ML algorithms and applications",Lecture
+CS401,Advanced AI,Computer Science,4,PROF005,Fall,2024,50,48,LH-105,Friday,09:00-10:30,"CS301,CS201","Deep learning and neural networks",Lecture
+DS101,Introduction to Data Science,Data Science,4,PROF006,Fall,2024,180,165,LH-201,Monday,14:00-15:30,"None","Statistical analysis and data visualization",Lecture
+DS201,Statistical Methods,Data Science,3,PROF007,Fall,2024,120,115,LH-202,Tuesday,14:00-15:30,"DS101,MATH101","Advanced statistical modeling",Lecture
+DS301,Big Data Analytics,Data Science,4,PROF008,Fall,2024,90,87,LH-203,Wednesday,10:45-12:15,"DS101,DS201","Hadoop, Spark, and distributed computing",Lecture
+DS401,Data Mining,Data Science,4,PROF009,Fall,2024,60,55,LH-204,Thursday,14:00-15:30,"DS201,DS301","Pattern recognition and knowledge discovery",Lecture
+AIE101,Foundations of AI,AI Engineering,4,PROF010,Fall,2024,160,152,LH-301,Monday,10:45-12:15,"None","Basic AI concepts and problem solving",Lecture
+AIE201,Computer Vision,AI Engineering,4,PROF011,Fall,2024,100,95,LH-302,Tuesday,09:00-10:30,"AIE101,CS101","Image processing and computer vision",Lecture
+AIE301,Natural Language Processing,AI Engineering,4,PROF012,Fall,2024,80,76,LH-303,Wednesday,09:00-10:30,"AIE101,CS102","Text processing and language models",Lecture
+AIE401,Robotics,AI Engineering,4,PROF013,Fall,2024,70,68,LH-304,Thursday,09:00-10:30,"AIE201,CS201","Autonomous systems and robotics",Lecture
+MATH101,Calculus I,Mathematics,4,PROF014,Fall,2024,300,278,LH-401,Monday,08:00-09:30,"None","Differential and integral calculus",Lecture
+MATH201,Linear Algebra,Mathematics,3,PROF015,Fall,2024,200,189,LH-402,Tuesday,08:00-09:30,"MATH101","Matrix operations and vector spaces",Lecture
+MATH301,Statistics,Mathematics,3,PROF016,Fall,2024,180,172,LH-403,Wednesday,08:00-09:30,"MATH101","Probability theory and statistical inference",Lecture
+PHYS101,Physics I,Physics,4,PROF017,Fall,2024,250,230,LH-501,Thursday,08:00-09:30,"MATH101","Mechanics and thermodynamics",Lecture
+PHYS201,Physics II,Physics,4,PROF018,Fall,2024,180,168,LH-502,Friday,08:00-09:30,"PHYS101","Electromagnetism and waves",Lecture
+ENG101,Technical Writing,English,3,PROF019,Fall,2024,220,205,LH-601,Monday,14:00-15:30,"None","Scientific and technical communication",Lecture
+ENG201,Research Methods,English,3,PROF020,Fall,2024,150,140,LH-602,Tuesday,14:00-15:30,"ENG101","Research methodologies and academic writing",Lecture
+BIO101,Introduction to Biology,Biology,4,PROF021,Fall,2024,200,185,LH-701,Wednesday,14:00-15:30,"None","Basic biological principles and processes",Lecture
+BIO201,Genetics,Biology,4,PROF022,Fall,2024,120,110,LH-702,Thursday,14:00-15:30,"BIO101","Heredity and genetic engineering",Lecture
+CHEM101,General Chemistry,Chemistry,4,PROF023,Fall,2024,180,165,LH-801,Friday,14:00-15:30,"None","Chemical bonding and reactions",Lecture
+PSYC101,Introduction to Psychology,Psychology,3,PROF024,Fall,2024,250,240,LH-901,Monday,16:00-17:30,"None","Human behavior and mental processes",Lecture
+ECON101,Microeconomics,Economics,3,PROF025,Fall,2024,200,190,LH-902,Tuesday,16:00-17:30,"None","Individual and firm decision making",Lecture

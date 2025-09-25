@@ -1,0 +1,11 @@
+faculty_id,name,department,designation,email,phone,courses_teaching,student_rating,performance_score,status,join_date,specialization,research_areas,office_location
+FAC001,Dr. Sarah Johnson,Computer Science,Professor,sarah.johnson@dsi.edu,+1-555-0101,3,4.8,92,Active,2015-08-15,Machine Learning,AI Ethics and Fairness,CS Building Room 301
+FAC002,Prof. Michael Chen,Data Science,Associate Professor,michael.chen@dsi.edu,+1-555-0102,4,4.9,95,Active,2017-01-20,Big Data Analytics,Data Mining and Visualization,DS Building Room 205
+FAC003,Dr. Emily Rodriguez,AI Engineering,Assistant Professor,emily.rodriguez@dsi.edu,+1-555-0103,2,4.7,88,Active,2019-09-01,Neural Networks,Deep Learning Applications,AI Lab Room 101
+FAC004,Prof. David Kim,Computer Science,Professor,david.kim@dsi.edu,+1-555-0104,3,4.6,85,On Leave,2014-03-10,Software Engineering,Distributed Systems,CS Building Room 425
+FAC005,Dr. Maria Santos,Data Science,Associate Professor,maria.santos@dsi.edu,+1-555-0105,3,4.8,91,Active,2016-06-12,Statistics,Predictive Analytics,DS Building Room 312
+FAC006,Prof. James Wilson,AI Engineering,Professor,james.wilson@dsi.edu,+1-555-0106,4,4.9,96,Active,2013-11-05,Computer Vision,Robotics and Automation,AI Lab Room 203
+FAC007,Dr. Lisa Chang,Computer Science,Assistant Professor,lisa.chang@dsi.edu,+1-555-0107,2,4.5,82,Active,2020-02-15,Cybersecurity,Network Security,CS Building Room 218
+FAC008,Prof. Robert Taylor,Data Science,Professor,robert.taylor@dsi.edu,+1-555-0108,3,4.7,89,Active,2012-09-20,Data Visualization,Business Intelligence,DS Building Room 156
+FAC009,Dr. Amanda Lee,AI Engineering,Associate Professor,amanda.lee@dsi.edu,+1-555-0109,3,4.8,93,Active,2018-04-08,Natural Language Processing,Conversational AI,AI Lab Room 305
+FAC010,Prof. Kevin Brown,Computer Science,Assistant Professor,kevin.brown@dsi.edu,+1-555-0110,2,4.4,79,Active,2021-01-10,Web Development,Full Stack Technologies,CS Building Room 142
